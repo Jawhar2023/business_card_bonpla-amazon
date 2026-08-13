@@ -1,8 +1,8 @@
 import { useRef, useState, useEffect, useCallback } from "react";
-import logo from "@/assets/bennani-optic-logo.png";
+import logo from "@/assets/bonplanamazon-logo.png";
 
 interface ParallaxLogoProps {
-  /** Softer neutrals for light “optic” card (matches printed logo). */
+  /** Soft brand neutrals for the light digital card. */
   variant?: "tech" | "brand";
 }
 
@@ -41,20 +41,20 @@ const ParallaxLogo = ({ variant = "tech" }: ParallaxLogoProps) => {
       <div
         className={
           isBrand
-            ? "absolute w-36 h-36 rounded-full border border-neutral-200/90"
-            : "absolute w-36 h-36 rounded-full border border-primary/20"
+            ? "absolute h-40 w-40 rounded-full border border-[#FF9900]/35"
+            : "absolute h-36 w-36 rounded-full border border-primary/20"
         }
         style={{ animation: "orbit-ring 8s linear infinite" }}
       >
         {[0, 90, 180, 270].map((deg) => (
           <div
             key={deg}
-            className={isBrand ? "absolute h-1.5 w-1.5 rounded-full bg-neutral-300" : "absolute h-1.5 w-1.5 rounded-full bg-primary"}
+            className={isBrand ? "absolute h-1.5 w-1.5 rounded-full bg-[#FF9900]" : "absolute h-1.5 w-1.5 rounded-full bg-primary"}
             style={{
               top: "50%",
               left: "50%",
-              transform: `rotate(${deg}deg) translateX(72px) translateY(-50%)`,
-              boxShadow: isBrand ? "none" : "var(--glow-cyan)",
+              transform: `rotate(${deg}deg) translateX(80px) translateY(-50%)`,
+              boxShadow: isBrand ? "0 0 8px hsl(36 100% 50% / 0.45)" : "var(--glow-cyan)",
               animation: "orbit-pulse 2s ease-in-out infinite",
               animationDelay: `${deg * 5}ms`,
             }}
@@ -63,16 +63,16 @@ const ParallaxLogo = ({ variant = "tech" }: ParallaxLogoProps) => {
       </div>
 
       <div
-        className="relative z-[1] h-[72px] w-[min(100%,220px)] overflow-hidden rounded-2xl bg-white px-2 py-1.5 will-change-transform"
+        className="relative z-[1] h-[96px] w-[min(100%,200px)] overflow-hidden rounded-2xl bg-white px-2 py-1.5 will-change-transform"
         style={{
           transform: `rotateY(${tilt.x}deg) rotateX(${tilt.y}deg)`,
           transition: "transform 0.1s ease-out",
           boxShadow: isBrand
-            ? "0 12px 40px -12px rgb(0 0 0 / 0.12), 0 0 0 1px rgb(0 0 0 / 0.06)"
+            ? "0 12px 40px -12px rgb(27 42 74 / 0.18), 0 0 0 1px rgb(27 42 74 / 0.08)"
             : "var(--glow-cyan)",
         }}
       >
-        <img src={logo} alt="Bennani Optic" className="h-full w-full object-contain object-center" />
+        <img src={logo} alt="BonPlanAmazon.tn" className="h-full w-full object-contain object-center" />
         {!isBrand && (
           <div
             className="pointer-events-none absolute inset-0 opacity-[0.06] mix-blend-overlay"
@@ -87,7 +87,7 @@ const ParallaxLogo = ({ variant = "tech" }: ParallaxLogoProps) => {
           <div
             className="pointer-events-none absolute inset-0 mix-blend-multiply opacity-[0.04]"
             style={{
-              background: "radial-gradient(circle at 100% 0%, hsl(22 90% 82%) 0%, transparent 55%)",
+              background: "radial-gradient(circle at 100% 0%, hsl(36 100% 70%) 0%, transparent 55%)",
             }}
           />
         )}

@@ -262,7 +262,7 @@
   display: inline-block;
   width: 3px;
   height: 1em;
-  background: hsl(22 35% 22%);
+  background: #FF9900;
   margin-left: 3px;
   animation: cursor-blink 0.8s step-end infinite;
   vertical-align: text-bottom;

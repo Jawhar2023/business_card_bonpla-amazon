@@ -92,24 +92,24 @@ const BackgroundEffects = ({ variant = "default" }: BackgroundEffectsProps) => {
   if (variant === "optic") {
     return (
       <div className="pointer-events-none fixed inset-0 z-0 overflow-hidden">
-        <div className="absolute inset-0 bg-gradient-to-b from-[#faf9f7] via-[#f4f2ee] to-[#e8e5e0]" />
+        <div className="absolute inset-0 bg-gradient-to-b from-[#f5f7fb] via-[#eef1f6] to-[#e2e7ef]" />
         <div
-          className="absolute h-[min(85vw,380px)] w-[min(85vw,380px)] rounded-full opacity-[0.42] blur-[90px]"
+          className="absolute h-[min(85vw,380px)] w-[min(85vw,380px)] rounded-full opacity-[0.38] blur-[90px]"
           style={{
-            background: "hsl(22 78% 88%)",
+            background: "#FF9900",
             top: "-18%",
             right: "-22%",
           }}
         />
         <div
-          className="absolute h-[200px] w-[200px] rounded-full opacity-25 blur-[60px]"
+          className="absolute h-[220px] w-[220px] rounded-full opacity-30 blur-[70px]"
           style={{
-            background: "hsl(22 55% 78%)",
-            bottom: "8%",
-            left: "-5%",
+            background: "#1B2A4A",
+            bottom: "6%",
+            left: "-8%",
           }}
         />
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_80%_60%_at_50%_40%,transparent_0%,rgb(0_0_0_/_0.03)_100%)]" />
+        <div className="absolute inset-0 bg-[radial-gradient(ellipse_80%_60%_at_50%_40%,transparent_0%,rgb(27_42_74_/_0.05)_100%)]" />
       </div>
     );
   }
